@@ -1,5 +1,9 @@
 # Repositorio de Ciberseguridad
 
+![TryHackMe](https://img.shields.io/badge/TryHackMe-labs-212C42?logo=tryhackme&logoColor=white)
+![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-labs-9FEF00?logo=hackthebox&logoColor=white)
+![ética](https://img.shields.io/badge/ética-solo%20entornos%20autorizados-lightgrey)
+
 Repositorio personal de notas, writeups y resúmenes de habilidades a partir de laboratorios prácticos de ciberseguridad (TryHackMe, HackTheBox, entre otros). El objetivo es documentar mi proceso de aprendizaje en pentesting ofensivo, metodología y herramientas, sirviendo también como portafolio técnico.
 
 ## Aviso y alcance
@@ -34,4 +38,4 @@ Nmap, Gobuster / dirb, enum4linux, Hydra, John the Ripper, LinEnum, Burp Suite, 
 
 ## Contacto
 
-Juan Camilo Castro Montoya LinkedIn: https://www.linkedin.com/in/juan-camilo-castro-montoya-145539340/
+Juan Camilo Castro Montoya · [LinkedIn](https://www.linkedin.com/in/juan-camilo-castro-montoya-145539340/)
